@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "fear_and_hunger",
+  "version": "${version}",
+
+  "name": "Fear and Hunger",
+  "description": "Mod based on game \"Fear and Hunger\".",
+  "authors": ["tewnyyAniwator"],
+  "contact": {
+    "homepage": "https://www.youtube.com/@tewnyyAniwator",
+    "sources": "https://github.com/tyownyyAniwator"
+  },
+
+  "license": "All-Rights-Reserved",
+  "icon": "assets/fear_and_hunger/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": ["net.tewnyyAniwator.client.fear_and_hungerDataGenerator"],
+    "client": ["net.tewnyyAniwator.client.fear_and_hungerClient"],
+    "main": ["net.tewnyyAniwator.fear_and_hunger"]
+  },
+
+  "mixins": [
+    "fear_and_hunger.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
